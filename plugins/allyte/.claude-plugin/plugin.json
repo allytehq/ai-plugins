@@ -1,0 +1,17 @@
+{
+  "name": "allyte",
+  "displayName": "Allyte",
+  "version": "0.10.0",
+  "description": "FinOps hubs skills and agents for AI coding agents.",
+  "author": {
+    "name": "Allyte",
+    "url": "https://github.com/allytehq"
+  },
+  "homepage": "https://finopshubs.com",
+  "license": "MIT",
+  "keywords": [
+    "allyte",
+    "finops",
+    "finops-hubs"
+  ]
+}

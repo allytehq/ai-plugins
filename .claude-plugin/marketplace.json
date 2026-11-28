@@ -1,0 +1,27 @@
+{
+  "name": "allyte",
+  "owner": {
+    "name": "Allyte",
+    "url": "https://github.com/allytehq"
+  },
+  "description": "Allyte plugins for AI coding agents",
+  "plugins": [
+    {
+      "name": "allyte",
+      "displayName": "Allyte",
+      "description": "FinOps hubs skills and agents for AI coding agents.",
+      "author": {
+        "name": "Allyte",
+        "url": "https://github.com/allytehq"
+      },
+      "homepage": "https://finopshubs.com",
+      "license": "MIT",
+      "keywords": [
+        "allyte",
+        "finops",
+        "finops-hubs"
+      ],
+      "source": "./plugins/allyte"
+    }
+  ]
+}
